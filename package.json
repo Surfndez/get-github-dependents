@@ -1,0 +1,20 @@
+{
+	"name": "get-github-dependents",
+	"description": "Fetch every dependent of a Git Repo",
+	"version": "0.0.0",
+	"author": "Jamie Mason <jamie@foldleft.io> (https://github.com/JamieMason)",
+	"dependencies": {
+		"puppeteer": "24.29.1"
+	},
+	"devDependencies": {
+		"tsx": "4.20.6",
+		"typescript": "5.9.3"
+	},
+	"keywords": [],
+	"license": "MIT",
+	"scripts": {
+		"fetch": "tsx index.ts",
+		"setup": "puppeteer browsers install chrome"
+	},
+	"type": "module"
+}
